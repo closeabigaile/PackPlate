@@ -16,7 +16,7 @@ in [Project 2 ai/artifacts/](Project%202%20ai/artifacts/).
 | Abigail Close | OpenAI Codex | GPT-6.1 Sol| M4 review, M0 verification, documentation, and CI |
 | Aditya | Claude Code (terminal / CLI) | Claude Opus 5.5 | Accounts, chat integration, saved diets, UI refresh, and demo videos |
 | Demaris | Claude Code (VS Code extension) | Claude Sonnet 5.5 | Drafting code, tests, and documents for the M3 dining assistant. Demaris set the requirements, tested it, and made the commits |
-| Satwi | TODO | TODO | Add the AI-use notes for crowd forecasting |
+| Satwi | Claude (browser chat) | Sonnet 5.5 | Crowd forecasting service, locations API, How Busy page, tests, and milestone documentation |
 | Supreme Constantine | ChatGPT (browser) | GPT-6 series | Meal recommendations, integration, testing, and documentation |
 
 ## Abigail — M4, M0, documentation, and CI
@@ -94,10 +94,32 @@ full session record.
 
 ## Satwi — crowd forecasting
 
-**TODO:** Satwi has not added her AI-use notes yet. Add the tool and model,
-session dates, requests, AI proposals, human review and corrections, and
-verification for the crowd-forecasting work. No AI-use details are assumed
-until she supplies them.
+Notes supplied by Satwi in [PR #19](https://github.com/closeabigaile/PackPlate/pull/19).
+The verification below records her reported session results.
+
+M2 predicted crowd levels - November 12-25, 2026
+
+AI tool: Claude (Sonnet 5.5), used in the browser chat.
+
+Files: `crowd_forecast.py`, `app/api/locations.py`, `app/schemas/crowd.py`, `app/schemas/locations.py`, `test_crowd_forecast.py`, `test_crowd_forecast_api.py`, `types.ts`, `Badges.tsx`, `busy/page.tsx`, and the M2 milestone description in docs.
+
+Task: Improve the busyness estimates without asking students to report crowd levels, while keeping the existing crowd reports working.
+
+AI assistance: Assisted with comparing options, writing the crowd forecast service, adding the forecast field to the locations API, adding a predicted badge to the How Busy page, writing tests, and drafting the milestone description. The first suggestion assumed a different tech stack (Flask and SQLite) and was corrected after Claude read the repository's FastAPI and Postgres code. The meal-rush times and cut-offs are hand-tuned guesses, and the campus calendar list is left empty because AI should not invent campus dates.
+
+Conclusion and verification: The existing crowd field was left unchanged so other features are not affected. The 13 forecast unit tests passed on my machine, and black, ruff and the docs generator ran clean. Claude also ran the backend tests in its own environment before handoff (100 passed). The 3 database API tests and the frontend checks are run by CI, and the predictions have not yet been compared with real crowds at a dining hall.
+
+Human reviewer: Satwi.
+
+M2 conclusion reports and saved outputs
+
+| Date | Report / conclusion | Supporting output |
+|---|---|---|
+| November 12-25, 2026 | Crowd forecast built and tested | `crowd_forecast.py`, 13 unit tests, 3 API tests |
+| November 27, 2026 | M2 milestone description added | Milestone description in docs |
+
+See [M2 — Predicted crowd levels](../docs/p3-m2-crowd-forecast.md) for the
+milestone description.
 
 ## Supreme — M5 meal comparison and integration
 
@@ -130,9 +152,8 @@ for the full session record.
 | 15 | [UI refresh and demo videos](artifacts/15-ui-refresh.md) | Aditya | 2026-11-25 |
 | 16 | [M3 dining assistant](artifacts/16-m3-dining-assistant.md) | Demaris | 2026-11-22 to 2026-11-25 |
 
-Abigail's notes and supporting reports are recorded above. Satwi's entry
-remains TODO. Keep the original artifact numbers so existing references
-remain identifiable.
+Abigail's and Satwi's notes and supporting reports are recorded above. Keep
+the original artifact numbers so existing references remain identifiable.
 
 ## Recording future sessions
 
