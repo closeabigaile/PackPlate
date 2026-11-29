@@ -15,13 +15,18 @@
 [![M0 Project 3](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup)](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg)](https://doi.org/10.5281/zenodo.23521650)
 
+[![Cleanup-branch Tests report](https://img.shields.io/badge/reports-Tests-2563eb)](https://github.com/closeabigaile/PackPlate/actions/runs/46204886386)
+[![CI evidence](https://img.shields.io/badge/reports-CI_evidence-2563eb)](proj_3/docs/ci-evidence.md)
+
+[![Python style and format configuration](https://img.shields.io/badge/config-Ruff_%2F_Black-475569)](proj_3/pyproject.toml)
+[![ESLint configuration](https://img.shields.io/badge/config-ESLint-475569)](proj_3/frontend/eslint.config.mjs)
+[![Prettier configuration](https://img.shields.io/badge/config-Prettier-475569)](proj_3/frontend/.prettierrc)
+[![TypeScript configuration](https://img.shields.io/badge/config-TypeScript-475569)](proj_3/frontend/tsconfig.json)
+[![CI configuration](https://img.shields.io/badge/config-CI-475569)](.github/workflows/tests.yml)
+
 **Project 3 teaser (26 seconds):** [Watch the teaser](proj_3/vids/teaser.mp4)
 
 **Project 3 feature walkthrough (4 minutes 12 seconds):** [Watch the walkthrough](proj_3/vids/Demo_vid_packplate.mp4)
-
-**Test and coverage reports:** [Cleanup-branch Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46204886386) · [CI evidence](proj_3/docs/ci-evidence.md)
-
-**Checker configurations:** [Python style and format](proj_3/pyproject.toml) · [ESLint](proj_3/frontend/eslint.config.mjs) · [Prettier](proj_3/frontend/.prettierrc) · [TypeScript](proj_3/frontend/tsconfig.json) · [CI](.github/workflows/tests.yml)
 
 A website that helps NC State students decide where to eat on campus. It puts
 dining hours, menus, and nutrition information from every campus dining
