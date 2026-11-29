@@ -1,19 +1,39 @@
 cff-version: 1.2.0
-message: "If you use PackPlate, please cite it as below."
-title: PackPlate
+message: "If you use the Project 3 version of PackPlate, please cite this software."
+title: "PackPlate: Project 3"
 abstract: >-
-  A website that helps NC State students decide where to eat on campus. It puts
-  dining hours, menus, and nutrition information from every campus dining
-  location in one place, and filters the menus by dietary restrictions and goals.
+  A campus dining website that helps NC State students choose where to eat using
+  dining hours, menus, nutrition information, and dietary filters. Project 3
+  extends the inherited Project 2 application with user accounts, crowd
+  forecasts, a dining assistant, private group chat, saved dietary profiles,
+  and meal recommendations.
 type: software
 authors:
-  - given-names: Ethan
-    family-names: Goodman
-  - given-names: Moe
-    family-names: Ko
-  - given-names: Savanah
-    family-names: Hendzel
-  - given-names: Morgan
-    family-names: Simon
-repository-code: "https://github.com/morgansimon425/PackPlate"
+  - given-names: Abigail
+    family-names: Close
+  - given-names: Aditya
+    family-names: Mahajan
+  - given-names: Demaris
+    family-names: Keleta
+  - given-names: Satwi
+    family-names: Shah
+  - given-names: Supreme
+    family-names: Constantine
+repository-code: "https://github.com/closeabigaile/PackPlate"
+version: "3.0.0"
+date-released: 2026-11-28
 license: MIT
+references:
+  - type: software
+    title: PackPlate
+    authors:
+      - given-names: Ethan
+        family-names: Goodman
+      - given-names: Moe
+        family-names: Ko
+      - given-names: Savanah
+        family-names: Hendzel
+      - given-names: Morgan
+        family-names: Simon
+    repository-code: "https://github.com/morgansimon425/PackPlate"
+    doi: "10.5281/zenodo.23521650"
