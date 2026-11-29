@@ -1,19 +1,19 @@
 # 🐺 PackPlate 🍽️
 
 <!-- The Tests badge retains the latest completed pytest result while another run is pending. -->
-<!-- Build, test counts, coverage, and Project 3 M0 follow Abigail/project3-docs-cleanup. Style, format, and type checks follow dev's latest application-code checks. Inherited M0 loop badges retain their original sources. -->
+<!-- Current-project badges follow main. Style, format, and type badges show main's latest applicable application-code checks. Inherited M0 loop badges retain their original sources. -->
 <p align="center">
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&amp;label=build" alt="Build" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcloseabigaile%2FPackPlate%2Fci-badges%2Ftests%2Fcleanup.json" alt="Tests" title="Most recent completed backend and ingestion test run" height="20"></a>
-  <a href="https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup"><img src="https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2" alt="Coverage" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=main&amp;label=build" alt="Build" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3Amain"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcloseabigaile%2FPackPlate%2Fci-badges%2Ftests%2Fmain.json" alt="Tests" title="Most recent completed backend and ingestion test run" height="20"></a>
+  <a href="https://app.codecov.io/github/closeabigaile/PackPlate/tree/main"><img src="https://codecov.io/gh/closeabigaile/PackPlate/branch/main/graph/badge.svg?precision=2" alt="Coverage" height="20"></a>
   <br>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev" alt="Ruff" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev" alt="Black" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev" alt="ESLint" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev" alt="Prettier" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev" alt="Typecheck" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=main" alt="Ruff" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=main" alt="Black" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=main" alt="ESLint" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=main" alt="Prettier" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=main" alt="Typecheck" height="20"></a>
   <br>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup" alt="M0 Project 3" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3Amain"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=main" alt="M0 Project 3" height="20"></a>
   <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev" alt="M0 loop 1" height="20"></a>
   <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev" alt="M0 loop 2" height="20"></a>
   <a href="https://doi.org/10.5281/zenodo.24640537"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24640537.svg" alt="DOI" height="20"></a>

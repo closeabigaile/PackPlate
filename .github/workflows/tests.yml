@@ -96,7 +96,7 @@ jobs:
           disable_search: true
           fail_ci_if_error: false
 
-      # Measure both suites for the branch-specific GitHub check below.
+      # Measure both suites for the stable main-branch badge below.
       # The optional inherited gist publisher still updates only on dev.
       - name: Count tests
         id: count
@@ -138,14 +138,14 @@ jobs:
   publish-test-count:
     name: Publish application test badge
     needs: python
-    if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/Abigail/project3-docs-cleanup' && needs.python.outputs.badge_message != '' }}
+    if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.python.outputs.badge_message != '' }}
     runs-on: ubuntu-latest
     # Only this job can publish files. It has no checkout and writes badge data
     # to the dedicated ci-badges branch, never to an application branch.
     permissions:
       contents: write
     concurrency:
-      group: cleanup-test-badge-publication
+      group: main-test-badge-publication
       cancel-in-progress: false
     steps:
       - name: Publish the latest completed pytest result
@@ -155,11 +155,11 @@ jobs:
           TEST_COLOR: ${{ needs.python.outputs.badge_color }}
         with:
           script: |
-            const sourceBranch = 'Abigail/project3-docs-cleanup';
+            const sourceBranch = 'main';
             const badgeBranch = 'ci-badges';
-            const badgePath = 'tests/cleanup.json';
+            const badgePath = 'tests/main.json';
             if (context.eventName !== 'push' || context.ref !== 'refs/heads/' + sourceBranch) {
-              throw new Error('Badge publishing is restricted to cleanup-branch pushes.');
+              throw new Error('Badge publishing is restricted to main-branch pushes.');
             }
             const repo = context.repo;
             let parent;
@@ -207,7 +207,7 @@ jobs:
             });
             const commit = await github.rest.git.createCommit({
               ...repo,
-              message: 'Update cleanup test badge from run ' + context.runId,
+              message: 'Update main test badge from run ' + context.runId,
               tree: tree.data.sha,
               parents: parent ? [parent] : [],
             });
