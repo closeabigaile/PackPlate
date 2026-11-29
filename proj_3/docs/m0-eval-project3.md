@@ -1,9 +1,12 @@
 # M0 — Project 3 risk-killer eval
 
-**Status (2026-11-19):** local and hosted evaluations completed. Both new
-targets met. The [successful GitHub run](https://github.com/closeabigaile/PackPlate/actions/runs/44661125326)
-also reproduced both inherited M0 loops. [Issue #8](https://github.com/closeabigaile/PackPlate/issues/8)
-is being maintained by Abigail.
+**Status (2026-11-28):** local and hosted evaluations completed. Both new
+targets met. The team confirmed the decision to **persevere** with the
+current account/chat scope and retain the benchmark.
+[Issue #8](https://github.com/closeabigaile/PackPlate/issues/8) is closed;
+the results and team decision are recorded below. The
+[earlier successful GitHub run](https://github.com/closeabigaile/PackPlate/actions/runs/44661125326)
+also reproduced both inherited M0 loops.
 
 This is the new M0 for Project 3's accounts and private collaboration.
 The inherited [Project 2 M0](Project%202%20docs/m0-eval.md) remains separate. Project 3 requires
@@ -169,9 +172,12 @@ Both inherited runs also reproduced their committed results:
 | Loop 1 | 6 confirmed false fits in 7,926 checked; target missed | 1,000/1,000 (100%) |
 | Loop 2 | 0 misses in 50 sampled answers, including 5 unclear | 902/1,000 (90.2%) |
 
-**Review recommendation:** persevere with the current account/chat scope,
-while retaining this benchmark as the other features are added. This is a
-recommendation; the team's decision has not been recorded in Issue #8.
+**Team review decision (confirmed November 28, 2026):** persevere with the
+current account/chat scope and retain this benchmark as the other features
+are added. The evaluation met both Project 3 targets, so the team will
+continue with the implementation and keep running the benchmark. This
+decision is recorded here; Issue #8 contains the risk and claim and is
+closed as completed.
 
 ## Limits to state in the results
 
@@ -240,12 +246,14 @@ automated thresholds or results were changed for the pilot.
 - [x] Both inherited M0 loops reproduced
 - [x] Separate Project 3 CI workflow added
 - [x] Hosted GitHub CI run completed
-- [x] Issue #8 description and team review decision completed
+- [x] Risk and claim recorded in Issue #8; issue closed as completed
+- [x] Team review decision confirmed and recorded here: persevere
 
-## Prepared update for Issue #8
+## Review summary for Issue #8
 
-The following summary is ready to add to the issue once the team confirms
-the review decision:
+The following summary records the completed evaluation and the team's
+confirmed decision. Issue #8 contains the risk and claim; the detailed
+results and decision are documented here.
 
 > M0 evaluates whether Project 3's accounts support reliable, private
 > collaboration. The claim requires 100% completion of six fixed authorized
@@ -266,5 +274,5 @@ the review decision:
 >
 > Hosted CI passed: https://github.com/closeabigaile/PackPlate/actions/runs/44661125326
 >
-> Recommended decision: persevere with the current account/chat scope and
-> keep running the benchmark. Team decision: pending confirmation in the issue.
+> Team decision (confirmed November 28, 2026): persevere with the current
+> account/chat scope and keep running the benchmark.

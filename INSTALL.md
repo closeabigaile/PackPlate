@@ -26,12 +26,12 @@ characters.
 ## 2. Get the code
 
 ```bash
-git clone --branch dev https://github.com/closeabigaile/PackPlate.git
+git clone --branch main https://github.com/closeabigaile/PackPlate.git
 cd PackPlate
 ```
 
-`dev` contains the integrated Project 3 application. If you already have a
-clone on your working branch, continue there.
+`main` contains the integrated Project 3 application. For an existing clone,
+switch to `main` and pull the latest changes before continuing.
 
 The application directory is now `proj_3/` (previously `proj_2/`). After
 pulling this rename, recreate any existing Python virtual environment under

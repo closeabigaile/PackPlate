@@ -83,7 +83,7 @@ steps, including Windows and the team's shared database, are in
 [INSTALL.md](INSTALL.md).
 
 ```bash
-git clone --branch dev https://github.com/closeabigaile/PackPlate.git
+git clone --branch main https://github.com/closeabigaile/PackPlate.git
 cd PackPlate
 python3 -m venv proj_3/.venv
 source proj_3/.venv/bin/activate
