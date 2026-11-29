@@ -1,9 +1,10 @@
 # 🐺 PackPlate 🍽️
 
+<!-- The Tests badge retains the latest completed pytest result while another run is pending. -->
 <!-- Build, test counts, coverage, and Project 3 M0 follow Abigail/project3-docs-cleanup. Style, format, and type checks follow dev's latest application-code checks. Inherited M0 loop badges and the DOI retain their original sources. -->
 <p align="center">
   <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&amp;label=build" alt="Build" height="20"></a>
-  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcloseabigaile%2FPackPlate%2Fcommits%2FAbigail%252Fproject3-docs-cleanup%2Fcheck-runs%3Fcheck_name%3DApplication%2520test%2520count%26filter%3Dlatest&amp;query=%24.check_runs%5B0%5D.output.title&amp;label=Tests&amp;color=blue" alt="Tests" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcloseabigaile%2FPackPlate%2Fci-badges%2Ftests%2Fcleanup.json" alt="Tests" title="Most recent completed backend and ingestion test run" height="20"></a>
   <a href="https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup"><img src="https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2" alt="Coverage" height="20"></a>
   <br>
   <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev" alt="Ruff" height="20"></a>
