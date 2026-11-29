@@ -18,11 +18,6 @@
   <a href="https://doi.org/10.5281/zenodo.23521650"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg" alt="DOI" height="20"></a>
   <br>
   <a href="proj_3/docs/ci-evidence.md"><img src="https://img.shields.io/badge/reports-CI_evidence-2563eb" alt="CI evidence" height="20"></a>
-  <a href="proj_3/pyproject.toml"><img src="https://img.shields.io/badge/config-Ruff_%2F_Black-475569" alt="Python style and format configuration" height="20"></a>
-  <a href="proj_3/frontend/eslint.config.mjs"><img src="https://img.shields.io/badge/config-ESLint-475569" alt="ESLint configuration" height="20"></a>
-  <a href="proj_3/frontend/.prettierrc"><img src="https://img.shields.io/badge/config-Prettier-475569" alt="Prettier configuration" height="20"></a>
-  <a href="proj_3/frontend/tsconfig.json"><img src="https://img.shields.io/badge/config-TypeScript-475569" alt="TypeScript configuration" height="20"></a>
-  <a href=".github/workflows/tests.yml"><img src="https://img.shields.io/badge/config-CI-475569" alt="CI configuration" height="20"></a>
 </p>
 
 **Project 3 teaser (26 seconds):**
