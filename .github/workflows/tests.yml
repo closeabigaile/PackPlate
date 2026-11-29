@@ -14,6 +14,9 @@ jobs:
   python:
     name: Backend and ingestion tests
     runs-on: ubuntu-latest
+    outputs:
+      badge_message: ${{ steps.count.outputs.message }}
+      badge_color: ${{ steps.count.outputs.color }}
     services:
       postgres:
         image: postgres:16
@@ -93,8 +96,8 @@ jobs:
           disable_search: true
           fail_ci_if_error: false
 
-      # Test-count badge: only pushes to dev update it, so feature branches
-      # don't overwrite the number. The JSON lives in a gist that shields.io reads.
+      # Measure both suites for the branch-specific GitHub check below.
+      # The optional inherited gist publisher still updates only on dev.
       - name: Count tests
         id: count
         if: ${{ !cancelled() }}
@@ -131,6 +134,88 @@ jobs:
           label: tests
           message: ${{ steps.count.outputs.message }}
           color: ${{ steps.count.outputs.color }}
+
+  publish-test-count:
+    name: Publish application test badge
+    needs: python
+    if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/Abigail/project3-docs-cleanup' && needs.python.outputs.badge_message != '' }}
+    runs-on: ubuntu-latest
+    # Only this job can publish files. It has no checkout and writes badge data
+    # to the dedicated ci-badges branch, never to an application branch.
+    permissions:
+      contents: write
+    concurrency:
+      group: cleanup-test-badge-publication
+      cancel-in-progress: false
+    steps:
+      - name: Publish the latest completed pytest result
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          TEST_MESSAGE: ${{ needs.python.outputs.badge_message }}
+          TEST_COLOR: ${{ needs.python.outputs.badge_color }}
+        with:
+          script: |
+            const sourceBranch = 'Abigail/project3-docs-cleanup';
+            const badgeBranch = 'ci-badges';
+            const badgePath = 'tests/cleanup.json';
+            if (context.eventName !== 'push' || context.ref !== 'refs/heads/' + sourceBranch) {
+              throw new Error('Badge publishing is restricted to cleanup-branch pushes.');
+            }
+            const repo = context.repo;
+            let parent;
+            let baseTree;
+            try {
+              const ref = await github.rest.git.getRef({ ...repo, ref: 'heads/' + badgeBranch });
+              parent = ref.data.object.sha;
+              const commit = await github.rest.git.getCommit({ ...repo, commit_sha: parent });
+              baseTree = commit.data.tree.sha;
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            if (parent) {
+              try {
+                const file = await github.rest.repos.getContent({ ...repo, path: badgePath, ref: parent });
+                const previous = JSON.parse(Buffer.from(file.data.content, 'base64').toString('utf8'));
+                const source = previous.source;
+                if (source && (source.runNumber > context.runNumber ||
+                    (source.runNumber === context.runNumber && source.runAttempt >= Number(process.env.GITHUB_RUN_ATTEMPT)))) {
+                  core.info('Keeping a newer or identical published result.');
+                  return;
+                }
+              } catch (error) {
+                if (error.status !== 404) throw error;
+              }
+            }
+            const badge = {
+              schemaVersion: 1,
+              label: 'Tests',
+              message: process.env.TEST_MESSAGE,
+              color: process.env.TEST_COLOR,
+              source: {
+                branch: sourceBranch,
+                sha: context.sha,
+                runNumber: context.runNumber,
+                runAttempt: Number(process.env.GITHUB_RUN_ATTEMPT),
+                url: 'https://github.com/' + repo.owner + '/' + repo.repo + '/actions/runs/' + context.runId,
+                scope: 'Backend and ingestion pytest suites; latest completed result.',
+              },
+            };
+            const tree = await github.rest.git.createTree({
+              ...repo,
+              ...(baseTree ? { base_tree: baseTree } : {}),
+              tree: [{ path: badgePath, mode: '100644', type: 'blob', content: JSON.stringify(badge, null, 2) + '\n' }],
+            });
+            const commit = await github.rest.git.createCommit({
+              ...repo,
+              message: 'Update cleanup test badge from run ' + context.runId,
+              tree: tree.data.sha,
+              parents: parent ? [parent] : [],
+            });
+            if (parent) {
+              await github.rest.git.updateRef({ ...repo, ref: 'heads/' + badgeBranch, sha: commit.data.sha, force: false });
+            } else {
+              await github.rest.git.createRef({ ...repo, ref: 'refs/heads/' + badgeBranch, sha: commit.data.sha });
+            }
 
   frontend:
     name: Frontend build

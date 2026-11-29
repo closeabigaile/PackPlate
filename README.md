@@ -1,20 +1,29 @@
 # 🐺 PackPlate 🍽️
 
-<!-- Badges report the dev branch. Each links to its workflow runs on dev. -->
-[![Tests](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
-[![Test count](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/EthanGoodman/723b874f576ec1c7acbc27ac884ffeca/raw/packplate-tests.json)](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
-[![Coverage](https://codecov.io/gh/morgansimon425/PackPlate/branch/dev/graph/badge.svg)](https://app.codecov.io/gh/morgansimon425/PackPlate/tree/dev)
-[![Ruff](https://github.com/morgansimon425/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev)
-[![Black](https://github.com/morgansimon425/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/black.yml?query=branch%3Adev)
-[![Prettier](https://github.com/morgansimon425/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev)
-[![ESLint](https://github.com/morgansimon425/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev)
-[![Typecheck](https://github.com/morgansimon425/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev)
-[![M0 loop 1](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev)
-[![M0 loop 2](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev)
-[![M0 Project 3](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_project3.yml?query=branch%3Adev)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg)](https://doi.org/10.5281/zenodo.23521650)
+<!-- The Tests badge retains the latest completed pytest result while another run is pending. -->
+<!-- Build, test counts, coverage, and Project 3 M0 follow Abigail/project3-docs-cleanup. Style, format, and type checks follow dev's latest application-code checks. Inherited M0 loop badges and the DOI retain their original sources. -->
+<p align="center">
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&amp;label=build" alt="Build" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcloseabigaile%2FPackPlate%2Fci-badges%2Ftests%2Fcleanup.json" alt="Tests" title="Most recent completed backend and ingestion test run" height="20"></a>
+  <a href="https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup"><img src="https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2" alt="Coverage" height="20"></a>
+  <br>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev" alt="Ruff" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev" alt="Black" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev" alt="ESLint" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev" alt="Prettier" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev" alt="Typecheck" height="20"></a>
+  <br>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup" alt="M0 Project 3" height="20"></a>
+  <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev" alt="M0 loop 1" height="20"></a>
+  <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev" alt="M0 loop 2" height="20"></a>
+  <a href="https://doi.org/10.5281/zenodo.23521650"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg" alt="DOI" height="20"></a>
+  <br>
+  <a href="proj_3/docs/ci-evidence.md"><img src="https://img.shields.io/badge/reports-CI_evidence-2563eb" alt="CI evidence" height="20"></a>
+</p>
 
-**Project 3 teaser (26 seconds):** [Watch the teaser](proj_3/vids/teaser.mp4)
+**Project 3 teaser (26 seconds):**
+
+https://github.com/user-attachments/assets/ea0fce16-9434-4a54-aa5c-7c6f2164497d
 
 **Project 3 feature walkthrough (4 minutes 12 seconds):** [Watch the walkthrough](proj_3/vids/Demo_vid_packplate.mp4)
 
