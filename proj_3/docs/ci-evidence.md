@@ -1,6 +1,51 @@
 # PackPlate CI evidence
 
-## Latest verified hosted checks — November 28, 2026
+## Latest verified main checks — November 28, 2026
+
+Verified branch: `main`\
+Verified commit: [`5fca940fb8dbe57a62fa953829815dd3efc92d76`](https://github.com/closeabigaile/PackPlate/commit/5fca940fb8dbe57a62fa953829815dd3efc92d76) (`Follow main for project badges`)\
+Hosted result: **Tests, the main test-badge publisher, and Project 3 M0 passed**, attempt 1
+
+| Check | Verified result | Evidence |
+|---|---|---|
+| Application tests | **389 backend + 85 ingestion = 474/474 passing; 0 skipped, failures, or errors** | [Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46215829026) |
+| Frontend build and generated documentation | Production build passed; generated API/reference files match the code | [Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46215829026) |
+| Project 3 M0 | Recorded outcomes reproduced and faulty controls checked: 6/6 authorized journeys and 0 unauthorized accesses in 21 denied attempts | [M0 run](https://github.com/closeabigaile/PackPlate/actions/runs/46215829003) |
+| Test-badge publication | Published the measured `main` result to `ci-badges/tests/main.json` | [Publisher job](https://github.com/closeabigaile/PackPlate/actions/runs/46215829026/job/141199943701) |
+| Coverage | Upload succeeded and Codecov processed the report; the combined Python coverage badge reads **89.62%** | [Codecov main report](https://app.codecov.io/github/closeabigaile/PackPlate/tree/main) |
+
+The [retained test and coverage artifact](https://github.com/closeabigaile/PackPlate/actions/runs/46215829026/artifacts/15291074208)
+contains the backend and ingestion JUnit reports and coverage XML files for
+this exact commit. The counts above were read from those JUnit reports.
+Artifacts have 30-day retention under the current workflow configuration.
+The test count covers the two application pytest suites; M0 journeys and the
+frontend build are reported separately. Codecov's number measures the
+reported Python code, not frontend coverage.
+
+### Main-branch badge configuration
+
+Current-project build, test, coverage, Project 3 M0, style, format, and type
+badges follow `main`. Coverage uploads authenticate with the configured
+`CODECOV_TOKEN`; Codecov is reporting results for this fork. The test-count
+badge reads `tests/main.json` from the dedicated `ci-badges` branch and does
+not require a Gist token. Only pushes to `main` can update that feed, using
+the publisher job's repository-scoped `GITHUB_TOKEN`. It keeps the latest
+completed result visible while another run is pending and prevents an older
+run from replacing a newer result. The previous cleanup feed is retained
+separately as history. Historical upstream M0 badges keep their attribution.
+
+The latest applicable main-branch checker runs also passed:
+[Ruff](https://github.com/closeabigaile/PackPlate/actions/runs/46212317414) · [Black](https://github.com/closeabigaile/PackPlate/actions/runs/46212317420) · [ESLint](https://github.com/closeabigaile/PackPlate/actions/runs/46212317381) · [Prettier](https://github.com/closeabigaile/PackPlate/actions/runs/46212317404) · [Typecheck](https://github.com/closeabigaile/PackPlate/actions/runs/46212317410).
+Those runs checked application revision
+[`218edea`](https://github.com/closeabigaile/PackPlate/commit/218edea3e63184b54c955749628df587732e190e).
+Their path filters do not rerun them for README, CI-evidence, or test-badge
+publisher-only edits; the checked application/configuration files are
+unchanged by this badge update.
+
+The links above attest to the exact listed revision. Live main badges track
+later completed runs. The earlier measurements below remain dated history.
+
+## Historical hosted snapshot — November 28, 2026 (dev before Codecov setup)
 
 Verified branch: `dev`\
 Verified commit: [`7db9bcaf35bffe86c48825b2b03b761578da66d7`](https://github.com/closeabigaile/PackPlate/commit/7db9bcaf35bffe86c48825b2b03b761578da66d7) (`Update posters`)\
