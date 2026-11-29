@@ -1,18 +1,21 @@
 # 🐺 PackPlate 🍽️
 
-<!-- Badges report the dev branch. Each links to its workflow runs on dev. -->
-[![Tests](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
-[![Test count](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/EthanGoodman/723b874f576ec1c7acbc27ac884ffeca/raw/packplate-tests.json)](https://github.com/morgansimon425/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
-[![Coverage](https://codecov.io/gh/morgansimon425/PackPlate/branch/dev/graph/badge.svg)](https://app.codecov.io/gh/morgansimon425/PackPlate/tree/dev)
-[![Ruff](https://github.com/morgansimon425/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev)
-[![Black](https://github.com/morgansimon425/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/black.yml?query=branch%3Adev)
-[![Prettier](https://github.com/morgansimon425/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev)
-[![ESLint](https://github.com/morgansimon425/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev)
-[![Typecheck](https://github.com/morgansimon425/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev)
+<!-- Current-project badges report this fork's dev branch. Inherited M0 loop badges and the DOI retain their original sources. -->
+[![Tests](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
+[![Ruff](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev)
+[![Black](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev)
+[![Prettier](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev)
+[![ESLint](https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev)
+[![Typecheck](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev)
 [![M0 loop 1](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev)
 [![M0 loop 2](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev)
-[![M0 Project 3](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_project3.yml?query=branch%3Adev)
+[![M0 Project 3](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3Adev)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg)](https://doi.org/10.5281/zenodo.23521650)
+
+**Test and coverage reports (verified November 28, 2026):**
+[Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734) ·
+[Test and coverage XML reports](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734/artifacts/15286369093) ·
+[CI evidence](proj_3/docs/ci-evidence.md)
 
 **Project 3 teaser (26 seconds):** [Watch the teaser](proj_3/vids/teaser.mp4)
 

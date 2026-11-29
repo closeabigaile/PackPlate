@@ -1,12 +1,48 @@
 # PackPlate CI evidence
 
-Branch: `Abigail/documentation` (local worktree)\
-Base commit: `02a64d5e853ce8bd2924261b82c8e77a3f721459` (not pushed)\
-Generated: 2026-11-24T21:16:01Z\
-Current result: **all local validation checks passed**\
-Hosted result for the updated workflows: **pending**
+## Latest verified hosted checks — November 28, 2026
 
-This report verifies the current local application and workflow edits. Only
+Verified branch: `dev`\
+Verified commit: [`7db9bcaf35bffe86c48825b2b03b761578da66d7`](https://github.com/closeabigaile/PackPlate/commit/7db9bcaf35bffe86c48825b2b03b761578da66d7) (`Update posters`)\
+Hosted result: **Tests and Project 3 M0 passed**, attempt 1
+
+| Workflow | Verified result | Evidence |
+|---|---|---|
+| Tests | Backend and ingestion tests, generated documentation check, and frontend production build passed | [Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734) |
+| M0 Project 3 | Recorded outcomes reproduced and faulty controls checked successfully | [M0 run](https://github.com/closeabigaile/PackPlate/actions/runs/46203585631) |
+
+The Tests run also successfully saved its Python test and coverage reports.
+The [report artifact](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734/artifacts/15286369093)
+contains the backend and ingestion JUnit results and coverage XML files.
+Artifacts have 30-day retention under the current workflow configuration.
+
+The test-count publication step was **skipped**: this fork does not have
+`GIST_SECRET` or `TEST_BADGE_GIST_ID` configured. The coverage-upload step
+completed, but the fork's Codecov badge returned **unknown** when checked;
+`CODECOV_TOKEN` is not configured. The README therefore links to this fork's
+verified CI reports for test counts and coverage. It does not use the
+previous team's metric feeds to report current-project results.
+
+The earlier revision
+[`26ba31e91dba3cb51dcc4310e2f541ed023407b4`](https://github.com/closeabigaile/PackPlate/commit/26ba31e91dba3cb51dcc4310e2f541ed023407b4)
+also passed the [Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46159544339)
+and [M0 run](https://github.com/closeabigaile/PackPlate/actions/runs/46159544488)
+on November 28. Both are retained as evidence for that exact revision.
+
+These hosted results verify the committed revisions above. They do not
+claim hosted verification of subsequent documentation edits on
+`Abigail/project3-docs-cleanup`.
+
+## Historical local validation — November 24, 2026
+
+Recorded branch: `Abigail/documentation` (local worktree)\
+Recorded base commit: `02a64d5e853ce8bd2924261b82c8e77a3f721459` (not pushed when recorded)\
+Generated: 2026-11-24T21:16:01Z\
+Local result at that time: **all local validation checks passed**\
+Hosted status at that time: **pending**
+
+The following measurements describe the November 24 local application and
+workflow edits. Only
 **Project 3 M0** is part of routine CI. The inherited M0 workflows are
 manual-only, and their 148 instrument tests are outside the current
 application test workflow. They were not run in this local verification.
@@ -39,9 +75,9 @@ The production build initially could not download its configured Google
 Fonts inside the restricted sandbox. It succeeded when that network access
 was permitted. All results in the table are the final completed checks.
 
-## Test-count scope
+### Test-count scope
 
-The current **474** count is the backend and ingestion pytest total. Both
+The **474** count in this local report is the backend and ingestion pytest total. Both
 suites ran against a dedicated local Postgres database with
 `REQUIRE_TEST_DB=1`; the JUnit reports record no skipped tests, failures, or
 errors. The Project 3 evaluator's six journeys and 21 denied attempts are
@@ -53,7 +89,7 @@ tests**. The decrease to 474 reflects the requested CI scope change, rather
 than a changed count of application tests. The original hosted count remains
 recorded in [summary.json](ci-evidence/summary.json).
 
-## Verified local Python coverage
+### Verified local Python coverage
 
 | Measured scope                    | Line coverage | Covered / executable lines | Branch coverage      |
 | --------------------------------- | ------------- | -------------------------- | -------------------- |
@@ -71,7 +107,7 @@ They are **local measurements**, not a claim about Codecov's hosted report.
 The portable XML copies below retain the original counts and coverage hits;
 machine hostnames are omitted and source roots are made repository-relative.
 
-## CI changes ready for the next hosted run
+### Workflow changes prepared on November 24
 
 - Project 3 M0 runs on pushes and pull requests. Both inherited M0 workflows
   run only when manually dispatched. Their source and historical results
@@ -88,11 +124,12 @@ machine hostnames are omitted and source roots are made repository-relative.
   It is not reported as a successful publication. Configured publication
   failures and application test failures still fail the workflow.
 
-Workflow syntax and the configuration branches were checked locally. The
-artifact upload and any configured gist publication still require an actual
-hosted run to verify their remote results.
+Workflow syntax and the configuration branches were checked locally. At the
+time of this report, artifact upload and any configured gist publication
+were awaiting hosted verification. The latest hosted results above confirm
+artifact upload and the skipped badge-publication path.
 
-## Last hosted snapshot
+## Historical hosted snapshot — November 22, 2026
 
 Branch: `dev`\
 Commit: [`eeefa498df914ebec1c1ceb65f22b12304f129c7`](https://github.com/closeabigaile/PackPlate/commit/eeefa498df914ebec1c1ceb65f22b12304f129c7)\
@@ -102,7 +139,7 @@ Run date: November 22, 2026 (UTC), attempt 1\
 That earlier run reported **622 passed**, but the overall Tests workflow
 failed at **Update test badge**, with **“Missing auth secret.”** The source
 annotation and step statuses are preserved in
-[steps.json](ci-evidence/steps.json). The current workflow edits address the
+[steps.json](ci-evidence/steps.json). The later workflow guard addresses the
 missing-configuration path; the earlier hosted result remains a failure.
 
 The older snapshot's workflow list includes the inherited M0 runs that were
@@ -111,9 +148,9 @@ represent the current required M0 scope. Its numeric hosted coverage was not
 verified: the run retained no Actions artifacts, and the Codecov commit
 lookup returned 404. The local coverage above is a separate measurement.
 
-## Supporting reports
+## Historical supporting reports
 
-- [local-validation.json](ci-evidence/local-validation.json): current local
+- [local-validation.json](ci-evidence/local-validation.json): November 24 local
   check results, tool versions, M0 outcomes, coverage, and source hashes.
 - [Backend JUnit report](ci-evidence/local/backend.xml).
 - [Ingestion JUnit report](ci-evidence/local/ingestion.xml).
@@ -124,7 +161,8 @@ lookup returned 404. The local coverage above is a separate measurement.
 - [steps.json](ci-evidence/steps.json): earlier hosted Tests and Project 3 M0
   job/step metadata and failure annotation.
 
-No new hosted run was triggered for these edits. Nothing was committed or
-pushed, and the README has not been changed. Refresh the hosted evidence
-once a completed run exists for the updated revision; check its source
-commit and attempt before citing a passing CI result.
+The November 24 local report was prepared before its workflow edits were
+committed or pushed and before the README badge sources were updated. Its
+measurements and supporting files remain as dated historical evidence.
+The latest verified hosted revisions and runs are listed at the top of this
+document.
