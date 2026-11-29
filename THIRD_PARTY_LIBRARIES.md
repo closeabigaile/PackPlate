@@ -2,17 +2,21 @@
 
 Every library, tool, and asset PackPlate uses, with its license. The licenses
 were read from each package's own metadata (the installed Python packages, and
-the npm lockfile `proj_2/frontend/package-lock.json`), not assumed. Versions
+the npm lockfile `proj_3/frontend/package-lock.json`), not assumed. Versions
 are the ones installed when this list was made (2026-10-19). Python
 requirements files don't pin most versions, so a fresh install may get newer
 ones.
+
+Project 3 dependency manifests were reviewed on 2026-11-24. No new
+direct Python or npm packages were identified. New assistant integrations
+are listed separately below.
 
 PackPlate itself is MIT licensed (see [LICENSE.md](LICENSE.md)).
 
 ## Python: direct dependencies
 
-From `proj_2/backend/requirements.txt`, `proj_2/ingestion/requirements.txt`,
-and `proj_2/requirements-dev.txt`.
+From `proj_3/backend/requirements.txt`, `proj_3/ingestion/requirements.txt`,
+and `proj_3/requirements-dev.txt`.
 
 | Package | Version | Used for | License |
 |---|---|---|---|
@@ -79,7 +83,7 @@ and `proj_2/requirements-dev.txt`.
 
 ## Website (npm): direct dependencies
 
-From `proj_2/frontend/package.json`.
+From `proj_3/frontend/package.json`.
 
 | Package | Version | Used for | License |
 |---|---|---|---|
@@ -122,7 +126,7 @@ is installed. The other non-MIT ones are `caniuse-lite` (CC-BY-4.0), `tslib`
 To see every package and its license:
 
 ```bash
-cd proj_2/frontend
+cd proj_3/frontend
 node -e "const l=require('./package-lock.json');for(const[k,v]of Object.entries(l.packages))if(k)console.log(k.replace('node_modules/',''),v.version,v.license)"
 ```
 
@@ -144,10 +148,29 @@ node -e "const l=require('./package-lock.json');for(const[k,v]of Object.entries(
 | astral-sh/ruff-pre-commit | Ruff commit hook | Apache-2.0 |
 | psf/black-pre-commit-mirror | Black commit hook (it only installs Black, which is MIT; the mirror repo has no license file) | — |
 
+## Project 3: Dining Assistant integrations
+
+Project 3 adds the following optional tools, models, and external services.
+They are accessed through HTTP and are not bundled Python or npm dependencies.
+
+| Tool or service | Used for | License |
+|---|---|---|
+| [Ollama](https://github.com/ollama/ollama) | Running the optional local language model | MIT |
+| [Qwen2.5-1.5B](https://ollama.com/library/qwen2.5) | Default language model for the Dining Assistant | Apache-2.0 |
+| [Nominatim](https://github.com/osm-search/Nominatim) | Looking up geographic locations | GPL-3.0-or-later (Python source) |
+| [OSRM](https://github.com/Project-OSRM/osrm-backend) | Calculating driving distances | BSD-2-Clause |
+
+The assistant uses rule-based answers when the language model is
+unavailable. If geocoding fails, it can ask the user for their location.
+If routing fails, it uses straight-line distances instead.
+
+These integrations can be configured or disabled through environment
+variables. External services have their own usage policies.
+
 ## Data
 
 Menus, nutrition labels, and hours come from NC State's NetNutrition
 (`netmenu2.cbord.com`) and dining.ncsu.edu. They are NC State's data, not a
 software library; NC State Dining gave the team permission to scrape them at
 most once or twice a day. A trimmed copy for the M0 eval is committed in
-`proj_2/eval/data/snapshot.json`.
+`proj_3/eval/data/snapshot.json`.
