@@ -1,28 +1,33 @@
 # 🐺 PackPlate 🍽️
 
 <!-- Build, test counts, coverage, and Project 3 M0 follow Abigail/project3-docs-cleanup. Style, format, and type checks follow dev's latest application-code checks. Inherited M0 loop badges and the DOI retain their original sources. -->
-[![Build](https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&label=build)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
-[![Tests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcloseabigaile%2FPackPlate%2Fcommits%2FAbigail%252Fproject3-docs-cleanup%2Fcheck-runs%3Fcheck_name%3DApplication%2520test%2520count%26filter%3Dlatest&query=%24.check_runs%5B0%5D.output.title&label=Tests&color=blue)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
-[![Coverage](https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2)](https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup)
-[![Ruff](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev)
-[![Black](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev)
-[![Prettier](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev)
-[![ESLint](https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev)
-[![Typecheck](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev)
-[![M0 loop 1](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev)
-[![M0 loop 2](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev)
-[![M0 Project 3](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup)](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg)](https://doi.org/10.5281/zenodo.23521650)
+<p align="center">
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&amp;label=build" alt="Build" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcloseabigaile%2FPackPlate%2Fcommits%2FAbigail%252Fproject3-docs-cleanup%2Fcheck-runs%3Fcheck_name%3DApplication%2520test%2520count%26filter%3Dlatest&amp;query=%24.check_runs%5B0%5D.output.title&amp;label=Tests&amp;color=blue" alt="Tests" height="20"></a>
+  <a href="https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup"><img src="https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2" alt="Coverage" height="20"></a>
+  <br>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev" alt="Ruff" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev" alt="Black" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/eslint.yml/badge.svg?branch=dev" alt="ESLint" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev" alt="Prettier" height="20"></a>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev" alt="Typecheck" height="20"></a>
+  <br>
+  <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup" alt="M0 Project 3" height="20"></a>
+  <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev" alt="M0 loop 1" height="20"></a>
+  <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev" alt="M0 loop 2" height="20"></a>
+  <a href="https://doi.org/10.5281/zenodo.23521650"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg" alt="DOI" height="20"></a>
+  <br>
+  <a href="proj_3/docs/ci-evidence.md"><img src="https://img.shields.io/badge/reports-CI_evidence-2563eb" alt="CI evidence" height="20"></a>
+  <a href="proj_3/pyproject.toml"><img src="https://img.shields.io/badge/config-Ruff_%2F_Black-475569" alt="Python style and format configuration" height="20"></a>
+  <a href="proj_3/frontend/eslint.config.mjs"><img src="https://img.shields.io/badge/config-ESLint-475569" alt="ESLint configuration" height="20"></a>
+  <a href="proj_3/frontend/.prettierrc"><img src="https://img.shields.io/badge/config-Prettier-475569" alt="Prettier configuration" height="20"></a>
+  <a href="proj_3/frontend/tsconfig.json"><img src="https://img.shields.io/badge/config-TypeScript-475569" alt="TypeScript configuration" height="20"></a>
+  <a href=".github/workflows/tests.yml"><img src="https://img.shields.io/badge/config-CI-475569" alt="CI configuration" height="20"></a>
+</p>
 
-[![CI evidence](https://img.shields.io/badge/reports-CI_evidence-2563eb)](proj_3/docs/ci-evidence.md)
+**Project 3 teaser (26 seconds):**
 
-[![Python style and format configuration](https://img.shields.io/badge/config-Ruff_%2F_Black-475569)](proj_3/pyproject.toml)
-[![ESLint configuration](https://img.shields.io/badge/config-ESLint-475569)](proj_3/frontend/eslint.config.mjs)
-[![Prettier configuration](https://img.shields.io/badge/config-Prettier-475569)](proj_3/frontend/.prettierrc)
-[![TypeScript configuration](https://img.shields.io/badge/config-TypeScript-475569)](proj_3/frontend/tsconfig.json)
-[![CI configuration](https://img.shields.io/badge/config-CI-475569)](.github/workflows/tests.yml)
-
-**Project 3 teaser (26 seconds):** [Watch the teaser](proj_3/vids/teaser.mp4)
+https://github.com/user-attachments/assets/ea0fce16-9434-4a54-aa5c-7c6f2164497d
 
 **Project 3 feature walkthrough (4 minutes 12 seconds):** [Watch the walkthrough](proj_3/vids/Demo_vid_packplate.mp4)
 
