@@ -96,8 +96,8 @@ jobs:
           disable_search: true
           fail_ci_if_error: false
 
-      # Test-count badge: only pushes to dev update it, so feature branches
-      # don't overwrite the number. The JSON lives in a gist that shields.io reads.
+      # Measure both suites for the branch-specific GitHub check below.
+      # The optional inherited gist publisher still updates only on dev.
       - name: Count tests
         id: count
         if: ${{ !cancelled() }}
