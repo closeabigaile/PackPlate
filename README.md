@@ -16,6 +16,7 @@
   <a href="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup"><img src="https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup" alt="M0 Project 3" height="20"></a>
   <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev" alt="M0 loop 1" height="20"></a>
   <a href="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev"><img src="https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev" alt="M0 loop 2" height="20"></a>
+  <a href="https://doi.org/10.5281/zenodo.24640537"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24640537.svg" alt="DOI" height="20"></a>
   <br>
   <a href="proj_3/docs/ci-evidence.md"><img src="https://img.shields.io/badge/reports-CI_evidence-2563eb" alt="CI evidence" height="20"></a>
 </p>
