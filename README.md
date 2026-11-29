@@ -1,7 +1,10 @@
 # 🐺 PackPlate 🍽️
 
-<!-- Current-project badges report this fork's dev branch. Inherited M0 loop badges and the DOI retain their original sources. -->
-[![Tests](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3Adev)
+<!-- Build, test counts, coverage, and Project 3 M0 follow Abigail/project3-docs-cleanup. Style, format, and type checks follow dev's latest application-code checks. Inherited M0 loop badges and the DOI retain their original sources. -->
+[![Build](https://img.shields.io/github/actions/workflow/status/closeabigaile/PackPlate/tests.yml?branch=Abigail%2Fproject3-docs-cleanup&label=build)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
+[![Tests](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
+[![Application test count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcloseabigaile%2FPackPlate%2Fcommits%2FAbigail%252Fproject3-docs-cleanup%2Fcheck-runs%3Fcheck_name%3DApplication%2520test%2520count%26filter%3Dlatest&query=%24.check_runs%5B0%5D.output.title&label=tests&color=blue)](https://github.com/closeabigaile/PackPlate/actions/workflows/tests.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
+[![Coverage](https://codecov.io/gh/closeabigaile/PackPlate/branch/Abigail%2Fproject3-docs-cleanup/graph/badge.svg?precision=2)](https://app.codecov.io/github/closeabigaile/PackPlate/tree/Abigail%2Fproject3-docs-cleanup)
 [![Ruff](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/ruff.yml?query=branch%3Adev)
 [![Black](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/black.yml?query=branch%3Adev)
 [![Prettier](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/prettier.yml?query=branch%3Adev)
@@ -9,17 +12,16 @@
 [![Typecheck](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/typecheck.yml?query=branch%3Adev)
 [![M0 loop 1](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0.yml?query=branch%3Adev)
 [![M0 loop 2](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml/badge.svg?branch=dev)](https://github.com/morgansimon425/PackPlate/actions/workflows/m0_loop2.yml?query=branch%3Adev)
-[![M0 Project 3](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=dev)](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3Adev)
+[![M0 Project 3](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml/badge.svg?branch=Abigail%2Fproject3-docs-cleanup)](https://github.com/closeabigaile/PackPlate/actions/workflows/m0_project3.yml?query=branch%3AAbigail%2Fproject3-docs-cleanup)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23521650.svg)](https://doi.org/10.5281/zenodo.23521650)
-
-**Test and coverage reports (verified November 28, 2026):**
-[Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734) ·
-[Test and coverage XML reports](https://github.com/closeabigaile/PackPlate/actions/runs/46203585734/artifacts/15286369093) ·
-[CI evidence](proj_3/docs/ci-evidence.md)
 
 **Project 3 teaser (26 seconds):** [Watch the teaser](proj_3/vids/teaser.mp4)
 
 **Project 3 feature walkthrough (4 minutes 12 seconds):** [Watch the walkthrough](proj_3/vids/Demo_vid_packplate.mp4)
+
+**Test and coverage reports:** [Cleanup-branch Tests run](https://github.com/closeabigaile/PackPlate/actions/runs/46204886386) · [CI evidence](proj_3/docs/ci-evidence.md)
+
+**Checker configurations:** [Python style and format](proj_3/pyproject.toml) · [ESLint](proj_3/frontend/eslint.config.mjs) · [Prettier](proj_3/frontend/.prettierrc) · [TypeScript](proj_3/frontend/tsconfig.json) · [CI](.github/workflows/tests.yml)
 
 A website that helps NC State students decide where to eat on campus. It puts
 dining hours, menus, and nutrition information from every campus dining

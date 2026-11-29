@@ -14,6 +14,9 @@ jobs:
   python:
     name: Backend and ingestion tests
     runs-on: ubuntu-latest
+    outputs:
+      badge_message: ${{ steps.count.outputs.message }}
+      badge_color: ${{ steps.count.outputs.color }}
     services:
       postgres:
         image: postgres:16
@@ -131,6 +134,36 @@ jobs:
           label: tests
           message: ${{ steps.count.outputs.message }}
           color: ${{ steps.count.outputs.color }}
+
+  publish-test-count:
+    name: Publish application test count
+    needs: python
+    if: ${{ !cancelled() && github.event_name == 'push' && needs.python.outputs.badge_message != '' }}
+    runs-on: ubuntu-latest
+    # This job publishes only a check; it does not check out or write repository files.
+    permissions:
+      checks: write
+    steps:
+      - name: Publish the measured pytest count
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          TEST_MESSAGE: ${{ needs.python.outputs.badge_message }}
+          TEST_COLOR: ${{ needs.python.outputs.badge_color }}
+        with:
+          script: |
+            const url = 'https://github.com/' + context.repo.owner + '/' + context.repo.repo + '/actions/runs/' + context.runId;
+            await github.rest.checks.create({
+              ...context.repo,
+              name: 'Application test count',
+              head_sha: context.sha,
+              status: 'completed',
+              conclusion: process.env.TEST_COLOR === 'brightgreen' ? 'success' : 'failure',
+              details_url: url,
+              output: {
+                title: process.env.TEST_MESSAGE,
+                summary: 'Measured backend and ingestion pytest results. Inherited evaluation tests and the frontend build are reported separately. [Open the workflow reports](' + url + ').',
+              },
+            });
 
   frontend:
     name: Frontend build
